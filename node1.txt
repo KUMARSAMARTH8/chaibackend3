@@ -1,0 +1,20 @@
+              get request from computer to server
+                  |
+computer/Mobile ---> server
+computer/Mobile <--- server
+
+//HOW TO DEPLOY BACKEND CODE IN PRODUCTION
+when computer sends a request server can send a response (listen to computer)
+listening mechanism is done by express
+
+npm init utility will walk you through creating a package.json file.
+
+Through node index.js(any other file) , we can run the file
+
+After giving start command in json we can run npm run start in terminal, same o/p but at server these scripts give benefit
+
+without running code in terminal it will not show o/p at localhost as when in react there is hot reloading(when you save the file ,everything is restarted at backend), for updated code you need to dp processing again
+
+IN deplyment in production you have to hide major data from others (username etc.) ,you use 3000 portnumber but at same time the user with other port num cannot use 3000 port num and want to use 4000 port num to enable that dotnet is used
+
+//original port number remains same used in indexjs(environment) and for user he can access in different port numbe through dotnet .env file
